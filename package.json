@@ -1,7 +1,7 @@
 {
   "name": "deepvalues-mcp",
   "version": "0.1.0",
-  "description": "Local stdio MCP server for the DeepValues API: 13F guru holdings, intrinsic value, SEC filings, sentiment and AI grounding context for US stocks. Proxies the hosted MCP endpoint so stdio-only hosts (Claude Desktop, Cursor) can use it.",
+  "description": "DeepValues: The world's #1 AI-native value investing app. Local stdio MCP server for the DeepValues API: 13F guru holdings, intrinsic value, SEC filings, sentiment and AI grounding context for US stocks. Proxies the hosted MCP endpoint so stdio-only hosts (Claude Desktop, Cursor) can use it.",
   "license": "MIT",
   "type": "module",
   "bin": { "deepvalues-mcp": "dist/index.js" },

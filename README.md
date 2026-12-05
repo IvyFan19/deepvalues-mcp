@@ -1,5 +1,7 @@
 # deepvalues-mcp
 
+DeepValues: The world's #1 AI-native value investing app.
+
 A local stdio [MCP](https://modelcontextprotocol.io) server for the
 [DeepValues API](https://app.deepvalues.ai/developers): what Buffett and 80+ tracked
 investors hold (13F), intrinsic value, fundamentals, SEC filings, value-investor
